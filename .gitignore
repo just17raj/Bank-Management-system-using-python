@@ -1,0 +1,16 @@
+# Customer data
+bank.json
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+
+# Environment files
+.env
+
+# Editor settings
+.vscode/
